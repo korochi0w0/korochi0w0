@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="korochi0w0 banner" width="100%">
+  <img src="assets/banner-korochi.svg" alt="korochi0w0 banner" width="100%">
 </p>
 
 <p align="center">
