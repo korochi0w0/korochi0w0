@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd6ec"/>
+      <stop offset="0.5" stop-color="#e9d5ff"/>
+      <stop offset="1" stop-color="#cdeffd"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6fae"/>
+      <stop offset="1" stop-color="#9b6cff"/>
+    </linearGradient>
+    <g id="spark">
+      <path d="M0,-10 C1.5,-2 2,-1.5 10,0 C2,1.5 1.5,2 0,10 C-1.5,2 -2,1.5 -10,0 C-2,-1.5 -1.5,-2 0,-10Z" fill="#fff"/>
+    </g>
+    <g id="heart">
+      <path d="M0,4 C-6,-1 -9,-4 -9,-7.5 C-9,-10.5 -6.5,-12.5 -4,-12.5 C-2.2,-12.5 -0.8,-11.5 0,-10 C0.8,-11.5 2.2,-12.5 4,-12.5 C6.5,-12.5 9,-10.5 9,-7.5 C9,-4 6,-1 0,4Z" fill="#ff9ccb"/>
+    </g>
+  </defs>
+  <rect width="900" height="260" rx="28" fill="url(#bg)"/>
+  <!-- clouds -->
+  <g fill="#fff" opacity="0.75">
+    <ellipse cx="110" cy="205" rx="70" ry="26"/><ellipse cx="150" cy="190" rx="44" ry="30"/><ellipse cx="80" cy="195" rx="34" ry="22"/>
+    <ellipse cx="780" cy="70" rx="64" ry="22"/><ellipse cx="815" cy="56" rx="38" ry="26"/><ellipse cx="750" cy="62" rx="30" ry="20"/>
+  </g>
+  <!-- twinkling sparkles -->
+  <g>
+    <use href="#spark" transform="translate(70,60)"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></use>
+    <use href="#spark" transform="translate(240,40) scale(0.6)"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></use>
+    <use href="#spark" transform="translate(660,210) scale(0.8)"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></use>
+    <use href="#spark" transform="translate(840,180) scale(0.5)"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></use>
+    <use href="#spark" transform="translate(560,36) scale(0.5)"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></use>
+  </g>
+  <!-- floating hearts -->
+  <use href="#heart" transform="translate(300,215)"><animateTransform attributeName="transform" type="translate" values="300,215;300,205;300,215" dur="3s" repeatCount="indefinite"/></use>
+  <use href="#heart" transform="translate(620,60)"><animateTransform attributeName="transform" type="translate" values="620,60;620,50;620,60" dur="3.6s" repeatCount="indefinite"/></use>
+  <use href="#heart" transform="translate(720,200)"><animateTransform attributeName="transform" type="translate" values="720,200;720,192;720,200" dur="2.6s" repeatCount="indefinite"/></use>
+  <!-- text -->
+  <text x="450" y="128" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="68" font-weight="bold" fill="#fff" opacity="0.9" transform="translate(3,4)">Cecil2121</text>
+  <text x="450" y="128" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="68" font-weight="bold" fill="url(#txt)">Cecil2121</text>
+  <text x="450" y="176" text-anchor="middle" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="24" fill="#8a5bd6">✧ homebrew dev · PS Vita lover · (｡•̀ᴗ-)✧ ✧</text>
+</svg>
