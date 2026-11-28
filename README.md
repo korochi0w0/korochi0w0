@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Cecil2121 banner" width="100%">
+  <img src="assets/banner.svg" alt="korochi0w0 banner" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Cecil2121&color=ff9ccb&style=flat-square&label=visitors+%E2%99%A1" alt="visitor count">
+  <img src="https://komarev.com/ghpvc/?username=korochi0w0&color=ff9ccb&style=flat-square&label=visitors+%E2%99%A1" alt="visitor count">
 </p>
 
 <img src="assets/divider.svg" width="100%">
@@ -17,11 +17,11 @@
 ```
   ∧,,,∧
  ( ̳• · • ̳)
- /    づ♡   hi, i'm Cecil! nice to meet you ~
+ /    づ♡   hi, i'm korochi! nice to meet you ~
 ```
 
 - 🎮 &nbsp;i love the **PlayStation Vita** and making homebrew for it
-- 🌸 &nbsp;currently working on **[KickVita](https://github.com/Cecil2121/KickVita)**, a Kick.com app for the Vita
+- 🌸 &nbsp;currently working on **[KickVita](https://github.com/korochi0w0/KickVita)**, a Kick.com app for the Vita
 - 🍓 &nbsp;learning C, networking and tiny-screen UI design
 - 💌 &nbsp;open an issue on any of my repos to say hi ~ (◕‿◕✿)
 
@@ -32,13 +32,13 @@
 <table>
   <tr>
     <td width="110" align="center">
-      <a href="https://github.com/Cecil2121/KickVita"><img src="assets/kickvita.png" width="96" alt="KickVita icon"></a>
+      <a href="https://github.com/korochi0w0/KickVita"><img src="assets/kickvita.png" width="96" alt="KickVita icon"></a>
     </td>
     <td>
-      <a href="https://github.com/Cecil2121/KickVita"><b>✧ KickVita ✧</b></a><br>
+      <a href="https://github.com/korochi0w0/KickVita"><b>✧ KickVita ✧</b></a><br>
       watch Kick.com live streams, VODs and clips on your PS Vita ♡<br>
       chat with emotes, follow your faves, get go-live alerts, and sign in right on the Vita ~ no PC needed!<br><br>
-      <a href="https://github.com/Cecil2121/KickVita/releases/latest"><img src="https://img.shields.io/badge/download-latest%20VPK-ff9ccb?style=for-the-badge" alt="download"></a>
+      <a href="https://github.com/korochi0w0/KickVita/releases/latest"><img src="https://img.shields.io/badge/download-latest%20VPK-ff9ccb?style=for-the-badge" alt="download"></a>
       <img src="https://img.shields.io/badge/platform-PS%20Vita-c9a6ff?style=for-the-badge" alt="platform">
     </td>
   </tr>
@@ -62,12 +62,12 @@
 ## ୨୧ my little stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Cecil2121&show_icons=true&hide_border=true&bg_color=fff0f7&title_color=ff6fae&icon_color=9b6cff&text_color=8a5bd6&border_radius=16" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cecil2121&layout=compact&hide_border=true&bg_color=fff0f7&title_color=ff6fae&text_color=8a5bd6&border_radius=16" alt="top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=korochi0w0&show_icons=true&hide_border=true&bg_color=fff0f7&title_color=ff6fae&icon_color=9b6cff&text_color=8a5bd6&border_radius=16" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=korochi0w0&layout=compact&hide_border=true&bg_color=fff0f7&title_color=ff6fae&text_color=8a5bd6&border_radius=16" alt="top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Cecil2121&hide_border=true&background=FFF0F7&ring=FF9CCB&fire=FF6FAE&currStreakNum=8A5BD6&sideNums=8A5BD6&currStreakLabel=FF6FAE&sideLabels=9B6CFF&dates=C9A6FF&border_radius=16" alt="streak">
+  <img src="https://streak-stats.demolab.com?user=korochi0w0&hide_border=true&background=FFF0F7&ring=FF9CCB&fire=FF6FAE&currStreakNum=8A5BD6&sideNums=8A5BD6&currStreakLabel=FF6FAE&sideLabels=9B6CFF&dates=C9A6FF&border_radius=16" alt="streak">
 </p>
 
 <img src="assets/divider.svg" width="100%">
